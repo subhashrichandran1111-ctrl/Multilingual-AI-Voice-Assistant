@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multilingual AI Voice Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Multilingual AI Voice Assistant</h1>
+        <p class="subtitle">Speak in English or Tamil and get an AI voice response.</p>
+
+        <label for="language">Choose your language</label>
+        <select id="language">
+            <option value="en">English</option>
+            <option value="ta">Tamil</option>
+        </select>
+
+        <div class="controls">
+            <button id="recordButton">Start Recording</button>
+            <button id="stopButton" disabled>Stop Recording</button>
+        </div>
+
+        <p id="status">Ready to start.</p>
+
+        <div class="result">
+            <h3>Your Speech</h3>
+            <p id="recognizedText">Your recognized speech will appear here.</p>
+        </div>
+
+        <div class="result">
+            <h3>AI Response</h3>
+            <p id="aiResponse">Your AI response will appear here.</p>
+            <audio id="responseAudio" controls></audio>
+        </div>
+
+        <button id="resetButton" class="reset">Reset Conversation</button>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
